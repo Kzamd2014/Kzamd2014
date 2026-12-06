@@ -10,7 +10,6 @@ I build things where **AI, hardware, and maps** meet: Claude-powered tools, ESP3
 
 **Hardware & mobile**
 - [Moisture](https://github.com/Kzamd2014/moisture): ESP32 capacitive soil moisture sensor → React Native app
-- [Digital Sextant](https://github.com/Kzamd2014/Digital-Sextant): iOS app that estimates your position by photographing stars (work in progress)
 
 **Data & maps**
 - [Tanker Tracker](https://github.com/Kzamd2014/tracker): real-time oil tanker tracking through the Strait of Hormuz with AIS data, Leaflet.js, and WebSockets
