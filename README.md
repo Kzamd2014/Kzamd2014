@@ -5,7 +5,6 @@ I build things where **AI, hardware, and maps** meet: Claude-powered tools, ESP3
 ## 🔧 What I'm building
 
 **AI tools**
-- [Job Scraper](https://github.com/Kzamd2014/JS): pulls LinkedIn job listings and ranks them against a resume using rule-based scoring + the Claude API, published as a filterable dashboard
 - [Claude Code Guide](https://github.com/Kzamd2014/claude-code-guide): interactive single-page reference for Claude Code ([live site](https://claude-code-guide-weld.vercel.app))
 
 **Hardware & mobile**
@@ -16,4 +15,4 @@ I build things where **AI, hardware, and maps** meet: Claude-powered tools, ESP3
 
 ## 🧰 Tools I use
 
-Python · JavaScript / TypeScript · Swift · HTML / CSS · ESP32 · React Native · Claude API
+JavaScript / TypeScript · Swift · HTML / CSS · ESP32 · React Native · Claude API
