@@ -1,6 +1,6 @@
 # Hi, I'm Zamojo 👋
 
-I build things where **AI, hardware, and maps** meet: Claude-powered tools, ESP32 sensors, iOS apps, and real-time data visualizations.
+I build things where **people, AI, hardware, and maps** meet: talent assessment tools, Claude-powered tools, ESP32 sensors, iOS apps, and real-time data visualizations.
 
 ## 🔧 What I'm building
 
