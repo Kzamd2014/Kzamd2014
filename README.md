@@ -4,6 +4,9 @@ I build things where **AI, hardware, and maps** meet: Claude-powered tools, ESP3
 
 ## 🔧 What I'm building
 
+**People & talent**
+- [Talentz](https://github.com/Kzamd2014/talentz): open-source assessment and impact-measurement tools for OD and talent practitioners
+
 **AI tools**
 - [Claude Code Guide](https://github.com/Kzamd2014/claude-code-guide): interactive single-page reference for Claude Code ([live site](https://claude-code-guide-weld.vercel.app))
 
