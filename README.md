@@ -1,4 +1,4 @@
-# Hi, I'm Zamojo 👋
+# Hi, I'm John Peacock 👋
 
 I build things where **people, AI, hardware, and maps** meet: talent assessment tools, Claude-powered tools, ESP32 sensors, iOS apps, and real-time data visualizations.
 
